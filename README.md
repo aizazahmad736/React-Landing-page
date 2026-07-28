@@ -28,5 +28,7 @@ If you are developing a production application, we recommend enabling type-aware
   }
 }
 ```
+<img width="941" height="440" alt="ether 1" src="https://github.com/user-attachments/assets/51e32319-3577-4066-8b36-2d4c21b0599e" />
+
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.

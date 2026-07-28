@@ -34,4 +34,6 @@ If you are developing a production application, we recommend enabling type-aware
 
 <img width="908" height="425" alt="ether 3" src="https://github.com/user-attachments/assets/6d517c15-f8d0-44f2-ad1f-e4685cca37ae" />
 
+<img width="881" height="425" alt="ethre 5" src="https://github.com/user-attachments/assets/1f5729d4-8882-4aa4-b816-b490ffb63ad6" />
+
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.

@@ -30,5 +30,6 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 <img width="941" height="440" alt="ether 1" src="https://github.com/user-attachments/assets/51e32319-3577-4066-8b36-2d4c21b0599e" />
 
+<img width="943" height="419" alt="ether 2" src="https://github.com/user-attachments/assets/98517ca4-cfdc-4f0e-a1bc-4e875d4d9f3f" />
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
